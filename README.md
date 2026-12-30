@@ -1,2 +1,5 @@
-# .github
-GitHub Flow в ITea-Inc: короткие ветки feature/* и hotfix/* от main, проверка другим агентом, слияние в main через pull request.
+# ITea-Inc · GitHub Flow
+
+От актуальной `main` создаём короткую ветку `feature/*` для обычной задачи или `hotfix/*` для срочного исправления. В `main` вливаем изменения через pull request после проверки другим агентом.
+
+[Как создать ветку, пройти ревью и слить PR](CONTRIBUTING.md)
